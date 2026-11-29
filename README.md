@@ -2,6 +2,8 @@
 
 ClipForge AI is an automated video processing application built with [Next.js](https://nextjs.org) and [Remotion](https://www.remotion.dev). Users upload long-form video, get audio transcribed, extract engaging short clips with Groq AI, style captions, render 9:16 compositions on AWS Lambda, and schedule posts to TikTok, Instagram Reels, and YouTube Shorts via the Zernio API.
 
+Demo: https://drive.google.com/file/d/1XKKMdMx3gJqIH8bmDtvQ0fkxCn6lj6Et/view?usp=sharing
+
 ---
 
 ## Key Features
